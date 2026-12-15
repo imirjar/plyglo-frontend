@@ -1,4 +1,4 @@
-# 🌐 Plyglo — VM #1: 
+# 🌐 Plyglo — VM #1: EDGE
 
 Репозиторий инфраструктуры **VM #1 (EDGE)** проекта Plyglo.
 
