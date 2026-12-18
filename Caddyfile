@@ -30,8 +30,8 @@ api.plyglo.com {
     import security_headers
     encode gzip zstd
 
-    @study_cors header Origin https://study.plyglo.com
-    @local_cors header_regexp Origin ^http://(localhost|127\.0\.0\.1)(:\d+)?$
+    @study_cors header Origin "https://study.plyglo.com"
+    @local_cors header_regexp Origin "^http://(localhost|127[.]0[.]0[.]1)(:[0-9]+)?$"
 
     header @study_cors Access-Control-Allow-Origin "https://study.plyglo.com"
     header @local_cors Access-Control-Allow-Origin "{http.request.header.Origin}"
