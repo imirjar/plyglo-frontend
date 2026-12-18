@@ -33,8 +33,8 @@ api.plyglo.com {
     @study_cors header Origin "https://study.plyglo.com"
     @local_cors header_regexp Origin "^http://(localhost|127[.]0[.]0[.]1)(:[0-9]+)?$"
 
-    header @study_cors Access-Control-Allow-Origin "https://study.plyglo.com"
-    header @local_cors Access-Control-Allow-Origin "{http.request.header.Origin}"
+    header @study_cors >Access-Control-Allow-Origin "https://study.plyglo.com"
+    header @local_cors >Access-Control-Allow-Origin "{http.request.header.Origin}"
     header {
         Access-Control-Allow-Credentials "true"
         Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
